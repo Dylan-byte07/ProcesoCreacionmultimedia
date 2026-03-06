@@ -1,0 +1,14 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color: rgb(255, 72, 164);
+}
+nav{
+    background-color: rgb(190, 126, 206);
+}
+aside{
+
+}
